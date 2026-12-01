@@ -11,7 +11,7 @@ public class Vol {
     private String dateHeureArrivee;
     private String etat;
 
-    // Associations du diagramme
+
     private Avion avion;
     private Pilote pilote;
     private List<PersonnelCabine> personnelCabineList;
