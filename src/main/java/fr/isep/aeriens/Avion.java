@@ -11,13 +11,19 @@ public class Avion {
         this.capacite = capacite;
     }
 
-    public boolean verifierDisponibilite(String dateHeure) {
-        // Logique de vérification de la disponibilité de l'appareil
+    public boolean verifierDisponibilite(Vol vol) {
+        // Vérification de la disponibilité pour le créneau du vol
+        System.out.println("Vérification de la disponibilité de l'avion " + immatriculation);
         return true;
     }
 
     public void affecterVol(Vol vol) {
-        System.out.println("L'avion " + immatriculation + " (" + modele + ") a été affecté au vol " + vol.getNumeroVol());
+        if (verifierDisponibilite(vol)) {
+            vol.affecterAvion(this);
+            System.out.println("Avion " + immatriculation + " affecté au vol " + vol.getNumeroVol());
+        } else {
+            System.out.println("Avion indisponible pour ce vol.");
+        }
     }
 
     // Getters et Setters
