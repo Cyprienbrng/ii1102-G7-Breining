@@ -18,7 +18,7 @@ public class Passager extends Personne {
         reservations.add(res);
         vol.ajouterPassager(this);
         System.out.println("Réservation effectuée pour le passager " + nom);
-    }
+    } //
 
     public void annulerReservation(String numeroReservation) {
         reservations.removeIf(r -> r.getNumeroReservation().equals(numeroReservation));
