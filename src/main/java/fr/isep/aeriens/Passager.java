@@ -14,7 +14,7 @@ public class Passager extends Personne {
     }
 
     public void reserverVol(Vol vol, String numeroReservation) {
-        Reservation res = new Reservation(numeroReservation, "2026-12-03", "Confirmée", vol, this);
+        Reservation res = new Reservation(numeroReservation, "2026-12-03", vol, this);
         reservations.add(res);
         vol.ajouterPassager(this);
         System.out.println("Réservation effectuée pour le passager " + nom);
