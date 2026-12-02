@@ -11,7 +11,6 @@ public class Vol {
     private String dateHeureArrivee;
     private String etat;
 
-
     private Avion avion;
     private Pilote pilote;
     private List<PersonnelCabine> personnelCabineList;
@@ -30,12 +29,12 @@ public class Vol {
 
     public void planifierVol() {
         this.etat = "Planifié";
-        System.out.println("Le vol " + numeroVol + " reliant " + origine + " à " + destination + " a été planifié.");
+        System.out.println("Vol " + numeroVol + " planifié avec succès de " + origine + " vers " + destination + ".");
     }
 
     public void annulerVol() {
         this.etat = "Annulé";
-        System.out.println("Le vol " + numeroVol + " a été annulé.");
+        System.out.println("Le vol " + numeroVol + " a bien été annulé.");
     }
 
     public void modifierVol(String origine, String destination, String dateHeureDepart, String dateHeureArrivee) {
@@ -43,43 +42,52 @@ public class Vol {
         this.destination = destination;
         this.dateHeureDepart = dateHeureDepart;
         this.dateHeureArrivee = dateHeureArrivee;
-        System.out.println("Les informations du vol " + numeroVol + " ont été mises à jour.");
+        System.out.println("Mise à jour effectuée pour le vol " + numeroVol + ".");
     }
 
     public void listingPassager() {
-        System.out.println("=== Listing des passagers du vol " + numeroVol + " ===");
-        for (Passager passager : passagerList) {
-            System.out.println("- " + passager.getNom() + " (Passeport : " + passager.getIdentifiant() + ")");
+        System.out.println("Liste des passagers pour le vol " + numeroVol + " :");
+        if (passagerList.isEmpty()) {
+            System.out.println("Aucun passager pour l'instant.");
+            return;
+        }
+        for (Passager p : passagerList) {
+            System.out.println("- " + p.getNom() + " (ID: " + p.getIdentifiant() + ")");
         }
     }
 
-    // Gestion des associations
+    // Gestion des associations du diagramme
     public void affecterAvion(Avion avion) {
         this.avion = avion;
-        System.out.println("Avion " + avion.getImmatriculation() + " affecté au vol " + numeroVol);
     }
 
     public void affecterPilote(Pilote pilote) {
         this.pilote = pilote;
-        System.out.println("Pilote " + pilote.getNom() + " affecté au vol " + numeroVol);
     }
 
     public void ajouterPersonnelCabine(PersonnelCabine personnel) {
         this.personnelCabineList.add(personnel);
-        System.out.println("Personnel de cabine " + personnel.getNom() + " ajouté au vol " + numeroVol);
     }
 
     public void ajouterPassager(Passager passager) {
         this.passagerList.add(passager);
     }
 
-    // Getters et Setters
+    // Getters et Setters de base
     public String getNumeroVol() {
         return numeroVol;
     }
 
     public void setNumeroVol(String numeroVol) {
         this.numeroVol = numeroVol;
+    }
+
+    public String getOrigine() {
+        return origine;
+    }
+
+    public String getDestination() {
+        return destination;
     }
 
     public String getEtat() {
