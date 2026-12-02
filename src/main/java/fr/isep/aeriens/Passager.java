@@ -14,9 +14,10 @@ public class Passager extends Personne {
     }
 
     public void reserverVol(Vol vol, String numeroReservation) {
-        Reservation res = new Reservation(numeroReservation, "2026-12-01", "Confirmée", vol, this);
+        Reservation res = new Reservation(numeroReservation, "2026-12-03", "Confirmée", vol, this);
         reservations.add(res);
-        System.out.println("Réservation " + numeroReservation + " effectuée pour le vol " + vol.getNumeroVol());
+        vol.ajouterPassager(this);
+        System.out.println("Réservation effectuée pour le passager " + nom);
     }
 
     public void annulerReservation(String numeroReservation) {
@@ -28,6 +29,11 @@ public class Passager extends Personne {
         return reservations;
     }
 
-    public String getPasseport() { return passeport; }
-    public void setPasseport(String passeport) { this.passeport = passeport; }
+    public String getPasseport() {
+        return passeport;
+    }
+
+    public void setPasseport(String passeport) {
+        this.passeport = passeport;
+    }
 }
