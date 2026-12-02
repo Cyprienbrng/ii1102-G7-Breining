@@ -14,10 +14,25 @@ public class Personne {
     }
 
     public void obtenirInfos() {
-        System.out.println("ID: " + identifiant + ", Nom: " + nom + ", Adresse: " + adresse + ", Contact: " + contact);
+        System.out.println("Informations de la personne : " + nom + " (ID: " + identifiant + ")");
+        System.out.println("Adresse : " + adresse);
+        System.out.println("Contact : " + contact);
     }
 
-    // Getters
-    public String getIdentifiant() { return identifiant; }
-    public String getNom() { return nom; }
+    // Getters de base
+    public String getIdentifiant() {
+        return identifiant;
+    }
+
+    public String getNom() {
+        return nom;
+    }
+
+    public String getAdresse() {
+        return adresse;
+    }
+
+    public String getContact() {
+        return contact;
+    }
 }
