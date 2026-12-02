@@ -10,14 +10,19 @@ public class PersonnelCabine extends Employe {
 
     @Override
     public String obtenirRole() {
-        return "Personnel de Cabine";
+        return "Personnel de cabine";
     }
 
     public void affecterVol(Vol vol) {
         vol.ajouterPersonnelCabine(this);
-        System.out.println("Personnel de cabine " + nom + " affecté au vol " + vol.getNumeroVol());
+        System.out.println("Personnel de cabine affecté au vol " + vol.getNumeroVol());
     }
 
-    public String getQualification() { return qualification; }
-    public void setQualification(String qualification) { this.qualification = qualification; }
+    public String getQualification() {
+        return qualification;
+    }
+
+    public void setQualification(String qualification) {
+        this.qualification = qualification;
+    }
 }
