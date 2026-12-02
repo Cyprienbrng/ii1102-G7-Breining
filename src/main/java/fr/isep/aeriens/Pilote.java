@@ -17,9 +17,22 @@ public class Pilote extends Employe {
 
     public void affecterVol(Vol vol) {
         vol.affecterPilote(this);
-        System.out.println("Pilote " + nom + " affecté au vol " + vol.getNumeroVol());
+        System.out.println("Pilote affecté au vol " + vol.getNumeroVol());
     }
 
-    public String getLicence() { return licence; }
-    public void setLicence(String licence) { this.licence = licence; }
+    public String getLicence() {
+        return licence;
+    }
+
+    public void setLicence(String licence) {
+        this.licence = licence;
+    }
+
+    public int getHeuresDeVol() {
+        return heuresDeVol;
+    }
+
+    public void setHeuresDeVol(int heuresDeVol) {
+        this.heuresDeVol = heuresDeVol;
+    }
 }
