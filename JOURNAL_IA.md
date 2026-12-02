@@ -1,5 +1,5 @@
 # Journal des contributions de l'IA
 
-| Date | Issue / PR | Outil         | Demande faite à l'IA | Gardé | Rejeté / corrigé |
-| :--- | :--- |:--------------| :--- | :--- |:-----------------|
-|  | | | ||                  |
+| Date | Issue / PR | Outil | Demande faite à l'IA | Gardé | Rejeté / corrigé                                                                                         |
+| :--- | :--- |:------| :--- | :--- |:---------------------------------------------------------------------------------------------------------|
+| 02/12/2026 | Issue `ia-autorisee` / PR `ia/calcul-duree-vol` | Gemini| Implémenter les méthodes `calculerDureeVolEnMinutes()` et `afficherDureeVol()` dans la classe `Vol` à partir des attributs `dateHeureDepart` et `dateHeureArrivee`. | Logique de calcul avec `LocalDateTime`, `Duration` et `DateTimeFormatter`, gestion d'erreurs via `try-catch`, et formatage de l'affichage en heures/minutes. | Rien rejeté sur le fond ; vérification et intégration manuelle dans `Vol.java` après revue de code par moi même.
