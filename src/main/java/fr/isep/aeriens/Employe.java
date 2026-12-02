@@ -14,6 +14,19 @@ public class Employe extends Personne {
         return "Employé générique";
     }
 
-    public String getNumeroEmploye() { return numeroEmploye; }
-    public void setNumeroEmploye(String numeroEmploye) { this.numeroEmploye = numeroEmploye; }
+    public String getNumeroEmploye() {
+        return numeroEmploye;
+    }
+
+    public void setNumeroEmploye(String numeroEmploye) {
+        this.numeroEmploye = numeroEmploye;
+    }
+
+    public String getDateEmbauche() {
+        return dateEmbauche;
+    }
+
+    public void setDateEmbauche(String dateEmbauche) {
+        this.dateEmbauche = dateEmbauche;
+    }
 }
