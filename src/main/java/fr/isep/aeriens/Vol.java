@@ -56,6 +56,29 @@ public class Vol {
         }
     }
 
+    // --- Méthodes de calcul de durée (Issue ia-autorisee) ---
+    public long calculerDureeVolEnMinutes() {
+        try {
+            java.time.format.DateTimeFormatter formatter = java.time.format.DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm");
+            java.time.LocalDateTime depart = java.time.LocalDateTime.parse(this.dateHeureDepart, formatter);
+            java.time.LocalDateTime arrivee = java.time.LocalDateTime.parse(this.dateHeureArrivee, formatter);
+            java.time.Duration duree = java.time.Duration.between(depart, arrivee);
+            return duree.toMinutes();
+        } catch (Exception e) {
+            System.out.println("Erreur de format pour les dates du vol " + numeroVol);
+            return -1;
+        }
+    }
+
+    public void afficherDureeVol() {
+        long minutes = calculerDureeVolEnMinutes();
+        if (minutes >= 0) {
+            long heures = minutes / 60;
+            long minsRestantes = minutes % 60;
+            System.out.println("Durée du vol " + numeroVol + " : " + heures + "h" + (minsRestantes < 10 ? "0" : "") + minsRestantes);
+        }
+    }
+
     // Gestion des associations du diagramme
     public void affecterAvion(Avion avion) {
         this.avion = avion;
