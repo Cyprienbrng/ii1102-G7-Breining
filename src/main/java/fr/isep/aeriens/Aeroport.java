@@ -7,6 +7,7 @@ public class Aeroport {
     private String nom;
     private String ville;
     private String description;
+
     private List<Vol> volsDepart;
     private List<Vol> volsArrivee;
 
@@ -22,6 +23,28 @@ public class Aeroport {
         System.out.println("Aéroport " + nom + " associé au vol " + vol.getNumeroVol());
     }
 
-    public String getNom() { return nom; }
-    public String getVille() { return ville; }
+    // Getters et Setters de base
+    public String getNom() {
+        return nom;
+    }
+
+    public void setNom(String nom) {
+        this.nom = nom;
+    }
+
+    public String getVille() {
+        return ville;
+    }
+
+    public void setVille(String ville) {
+        this.ville = ville;
+    }
+
+    public String getDescription() {
+        return description;
+    }
+
+    public void setDescription(String description) {
+        this.description = description;
+    }
 }
