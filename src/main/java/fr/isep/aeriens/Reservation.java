@@ -4,33 +4,50 @@ public class Reservation {
     private String numeroReservation;
     private String dateReservation;
     private String statut;
+
     private Vol vol;
     private Passager passager;
 
-    public Reservation(String numeroReservation, String dateReservation, String statut, Vol vol, Passager passager) {
-        this.numeroReservation = numeroReservation;
-        this.dateReservation = dateReservation;
-        this.statut = statut;
+    public Reservation(String num, String date, Vol vol, Passager passager) {
+        this.numeroReservation = num;
+        this.dateReservation = date;
         this.vol = vol;
         this.passager = passager;
+        this.statut = "En attente";
     }
 
     public void confirmerReservation() {
-        this.statut = "Confirmée";
-        System.out.println("Réservation " + numeroReservation + " confirmée.");
+        statut = "Confirmée";
+        System.out.println("La reservation " + numeroReservation + " est confirmee.");
     }
 
     public void annulerReservation() {
-        this.statut = "Annulée";
-        System.out.println("Réservation " + numeroReservation + " annulée.");
+        statut = "Annulée";
+        System.out.println("Reservation annulee pour " + numeroReservation);
     }
 
     public void modifierReservation(String nouveauStatut) {
-        this.statut = nouveauStatut;
-        System.out.println("Réservation " + numeroReservation + " modifiée.");
+        statut = nouveauStatut;
     }
 
-    public String getNumeroReservation() { return numeroReservation; }
-    public String getStatut() { return statut; }
-    public Vol getVol() { return vol; }
+    // Getters de base
+    public String getNumeroReservation() {
+        return numeroReservation;
+    }
+
+    public String getDateReservation() {
+        return dateReservation;
+    }
+
+    public String getStatut() {
+        return statut;
+    }
+
+    public Vol getVol() {
+        return vol;
+    }
+
+    public Passager getPassager() {
+        return passager;
+    }
 }
