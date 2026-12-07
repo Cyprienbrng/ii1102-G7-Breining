@@ -1,6 +1,6 @@
  Système de Gestion Aérienne
 
-Application Java de gestion d'une compagnie aérienne développée dans le cadre du module d'Algorithmicité et Programmation Java (ISEP). Le projet met en œuvre des concepts avancés de programmation orientée objet (POO) tels que l'héritage, l'encapsulation, les associations et la composition[cite: 2, 3].
+Application Java de gestion d'une compagnie aérienne développée dans le cadre du module d'Algorithmicité et Programmation Java (ISEP). Le projet met en œuvre des concepts avancés de programmation orientée objet (POO) tels que l'héritage, l'encapsulation, les associations et la composition
 
  👥 Membres du Groupe
 * **Cyprien Breining** (Identifiant GitHub : `Cyprienbrng`)
@@ -17,9 +17,9 @@ Gestion Git & Collaboration :
    * Traçabilité de l'assistance IA documentée dans le fichier `JOURNAL_IA.md`[cite: 2, 3].
 
 ⚙️ Instructions de Compilation et d'Exécution
-Le projet utilise l'outil de gestion et d'automatisation **Maven**[cite: 2].
+Le projet utilise l'outil de gestion et d'automatisation Maven
 
 1. Cloner le dépôt :
-   ```bash
+
    git clone [https://github.com/Cyprienbrng/ii1102-G7-Breining.git](https://github.com/Cyprienbrng/ii1102-G7-Breining.git)
    cd ii1102-G7-Breining
