@@ -17,7 +17,7 @@ Gestion Git & Collaboration :
    * Traçabilité de l'assistance IA documentée dans le fichier `JOURNAL_IA.md`[cite: 2, 3].
 
 ⚙️ Instructions de Compilation et d'Exécution
-Le projet utilise l'outil de gestion et d'automatisation **Maven**[cite: 2].
+Le projet utilise l'outil de gestion et d'automatisation Maven
 
 1. Cloner le dépôt :
    ```bash
