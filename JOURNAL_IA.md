@@ -1,5 +1,6 @@
-# Journal des contributions de l'IA
+# Journal d'utilisation de l'IA
 
-| Date | Issue / PR | Outil | Demande faite à l'IA | Gardé | Rejeté / corrigé                                                                                         |
+| Date | Issue / PR | Outil | Demande faite à l'IA | Gardé | Rejeté / corrigé |
 | :--- | :--- |:------| :--- | :--- |:---------------------------------------------------------------------------------------------------------|
-| 02/12/2026 | Issue `ia-autorisee` / PR `ia/calcul-duree-vol` | Gemini| Implémenter les méthodes `calculerDureeVolEnMinutes()` et `afficherDureeVol()` dans la classe `Vol` à partir des attributs `dateHeureDepart` et `dateHeureArrivee`. | Logique de calcul avec `LocalDateTime`, `Duration` et `DateTimeFormatter`, gestion d'erreurs via `try-catch`, et formatage de l'affichage en heures/minutes. | Rien rejeté sur le fond ; vérification et intégration manuelle dans `Vol.java` après revue de code par moi même.
+| 02/12/2026 | Issue `ia-autorisee` / PR `ia/calcul-duree-vol` | Gemini| Implémenter les méthodes `calculerDureeVolEnMinutes()` et `afficherDureeVol()` dans la classe `Vol` à partir des attributs `dateHeureDepart` et `dateHeureArrivee`. | Logique de calcul avec `LocalDateTime`, `Duration` et `DateTimeFormatter`, gestion d'erreurs via `try-catch`, et formatage de l'affichage en heures/minutes. | Rien rejeté sur le fond ; vérification et intégration manuelle dans `Vol.java` après revue de code par moi même. |
+| 07/12/2026 | Docs / PR `docs/journal-ia-et-readme` | Gemini | Rédiger et structurer les sections du `README.md` et du `JOURNAL_IA.md` à partir des informations et règles du projet. | L'architecture des sections du `README.md` (fonctionnalités, commandes Maven, limites) et la mise en forme du tableau de suivi. | Personnalisation manuelle des membres du groupe, vérification de l'état d'avancement réel du projet et ajout de mes propres retours dans le journal. |
