@@ -2,6 +2,7 @@
 
 Application Java de gestion d'une compagnie aérienne développée dans le cadre du module d'Algorithmicité et Programmation Java (ISEP). Le projet met en œuvre des concepts avancés de programmation orientée objet (POO) tels que l'héritage, l'encapsulation, les associations et la composition
 
+
  👥 Membres du Groupe
 * **Cyprien Breining** (Identifiant GitHub : `Cyprienbrng`)
 
@@ -23,3 +24,10 @@ Le projet utilise l'outil de gestion et d'automatisation Maven
 
    git clone [https://github.com/Cyprienbrng/ii1102-G7-Breining.git](https://github.com/Cyprienbrng/ii1102-G7-Breining.git)
    cd ii1102-G7-Breining
+
+ Limites connues et fonctionnalités non terminées
+
+- **Persistance des données :** L'application fonctionne uniquement en mémoire vive (collections Java `ArrayList`). Aucune base de données ni sauvegarde automatique dans des fichiers externes (CSV/JSON) n'est implémentée ; les données sont réinitialisées à chaque redémarrage du programme.
+- **Interface utilisateur :** L'interaction se fait exclusivement en ligne de commande (console) ou via l'exécution de scénarios de test ; aucune interface graphique (JavaFX/Swing) n'a été développée.
+- **Gestion avancée des conflits horaires :** La vérification de disponibilité d'un avion ou d'un membre d'équipage contrôle les chevauchements directs, mais ne prend pas encore en compte les temps de rotation (escale technique) entre deux vols consécutifs.
+- **Facturation et paiement :** Le système gère la création et l'annulation des réservations, mais n'intègre pas de module de paiement ni de calcul dynamique des tarifs selon la classe ou la période.
