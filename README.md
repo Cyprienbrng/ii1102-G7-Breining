@@ -20,6 +20,6 @@ Gestion Git & Collaboration :
 Le projet utilise l'outil de gestion et d'automatisation Maven
 
 1. Cloner le dépôt :
-   ```bash
+
    git clone [https://github.com/Cyprienbrng/ii1102-G7-Breining.git](https://github.com/Cyprienbrng/ii1102-G7-Breining.git)
    cd ii1102-G7-Breining
