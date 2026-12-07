@@ -1,6 +1,6 @@
  Système de Gestion Aérienne
 
-Application Java de gestion d'une compagnie aérienne développée dans le cadre du module d'Algorithmicité et Programmation Java (ISEP). Le projet met en œuvre des concepts avancés de programmation orientée objet (POO) tels que l'héritage, l'encapsulation, les associations et la composition
+Application Java de gestion d'une compagnie aérienne développée dans le cadre du module d'Algorithme et Programmation Java (ISEP). Le projet met en œuvre des concepts avancés de programmation orientée objet (POO) tels que l'héritage, l'encapsulation, les associations et la composition
 
 
  👥 Membres du Groupe
